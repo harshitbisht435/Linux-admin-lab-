@@ -61,6 +61,7 @@ A basic disk-monitoring automation script.
 Run the scripts from the repository directory:
 
 ```bash
+#!/usr/bin/env bash
 bash scripts/system-check.sh
 bash scripts/disk-monitor.sh
 ```
